@@ -50,7 +50,7 @@
 | [ x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | ETU005028 | Fait | |
 | [ x ] | Connexion à la base configurée et testée | ETU005029 | Fait | |
 | [ x ] | Répartition des tâches entre les deux membres du binôme | ETU005028 | Fait | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [ x ] | Lecture complète du sujet et liste des questions au besoin | ETU005028 | Fait | |
 
 ## 1. Conception de la base de données
 
